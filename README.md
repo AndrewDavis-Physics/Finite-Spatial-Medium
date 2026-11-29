@@ -17,13 +17,13 @@ I understand the physical logic of this framework inside and out because I built
 
 ## Getting Started: Core Reading
 If you are new to the framework, start here before diving into the thought experiments:
-- **[Einstein's Unfinished Substrate: The Finite Spatial Medium and the Elastomechanics of Gravity](Einstein's%20Unfinished%20Substrate%20-%20The%20Finite%20Spatial%20Medium%20and%20the%20Elastomechanics%20of%20Gravity.md)** – The architectural foundation: space as a discrete, volume-conserving cellular medium with an invariant update speed.
-- **[The Elastomechanical Translation of the Fundamental Forces: A Unification via the Finite Spatial Medium](The%20Elastomechanical%20Translation%20of%20the%20Fundamental%20Forces%20-%20A%20Unification%20via%20the%20Finite%20Spatial%20Medium.md)** – How gravity (compression), electromagnetism (shear), the strong force (incompressibility limit), and the weak force (shear-slip relief) emerge from a single medium.
+- **[Einstein's Unfinished Substrate: The Finite Spatial Medium and the Elastomechanics of Gravity](01_Einstein's_Unfinished_Substrate.md)** – The architectural foundation: space as a discrete, volume-conserving cellular medium with an invariant update speed.
+- **[The Elastomechanical Translation of the Fundamental Forces: A Unification via the Finite Spatial Medium](02_The_Elastomechanical_Translation_of_the_Fundamental_Forces.md)** – How gravity (compression), electromagnetism (shear), the strong force (incompressibility limit), and the weak force (shear-slip relief) emerge from a single medium.
 
 ---
 
 ## Thought Experiments: The FSM in Application
-Each thought experiment applies the strict elastomechanical principles of the Eleven Postulates and Fundamental Forces to resolve specific cosmological, astrophysical, and subatomic anomalies.
+Each thought experiment applies the strict elastomechanical principles of the Ten Postulates and Fundamental Forces to resolve specific cosmological, astrophysical, and subatomic anomalies.
 
 ### Section 1: Timeline of the Universe
 * **[Experiment 1](Thought_Experiments/1_Timeline_of_the_Universe/01%20-%20The%20Giant%20Cosmic%20Sneeze.md):** Surviving primordial black hole seeds from the asynchronous cosmic rebound.
@@ -72,11 +72,4 @@ Each thought experiment applies the strict elastomechanical principles of the El
 * **[Experiment 32](Thought_Experiments/7_Particle_Kinematics_and_Cosmological_Interactions/32%20-%20Primordial%20Expansion%20Rate%20%26%20The%20Beryllium%20Synthesis%20Cutoff.md):** The Cosmological Lithium Problem resolved by rapid node dilation outrunning Beryllium-7 synthesis dwell times.
 * **[Experiment 33](Thought_Experiments/7_Particle_Kinematics_and_Cosmological_Interactions/33%20-%20The%20Intergalactic%20Recombination%20%26%20Structural%20Expansion%20Shear.md):** The Photon Underproduction Crisis resolved by void decompression generating turbulent kinetic suppression of recombination.
 * **[Experiment 34](Thought_Experiments/7_Particle_Kinematics_and_Cosmological_Interactions/34%20-%20The%20Particle%20Cutoff%20Paradox%20and%20Kinetic%20Resonance.md):** GZK limit bypass by UHECRs explained through extreme-scale kinetic de-resonance and node saturation (ש_MIN).
-* **[Experiment 35](Thought_Experiments/7_Particle_Kinematics_and_Cosmological_Interactions/35%20-%20The%20Neutrino%20Detection%20Anomaly%20and%20Terrestrial%20De-Resonance.md):** Missing EeV in-ice radio cascades and upward air showers explained by extreme shear saturation (ש_S-MAX) Earth transparency.
-
-### Section 8: Cosmic Oddities & Deep-Time Artifacts
-* **[Experiment 36](Thought_Experiments/8_Cosmic_Oddities_and_Deep_Time_Artifacts/36%20-%20The%20Swallowed%20Primordial%20Cloud,%20the%20Induced%20Hypergiant%20Purge,%20and%20the%20Symmetrical%20Blast%20Radius%20of%20Hoag's%20Object.md):** Hoag's Object formed by a swallowed primordial cloud, hypergiant purge, and 13-billion-year substrate healing.
-* **[Experiment 37](Thought_Experiments/8_Cosmic_Oddities_and_Deep_Time_Artifacts/37%20-%20The%20Space%20Roar,%20The%20Recombination%20Flash,%20and%20the%20Kinetic%20Echo.md):** The Space Roar as the redshifted non-thermal radio flash of the cosmic rebound shockfront breaking the recombination barrier.
-* **[Experiment 38](Thought_Experiments/8_Cosmic_Oddities_and_Deep_Time_Artifacts/38%20-%20Resolving%20Wave-Particle%20Duality%20and%20the%20Transverse%20Shear%20Limit.md):** The Double-Slit Experiment resolved as dual-mode pilot wake propagation; measurement collapse is energetic shear saturation (ש_S-MAX).
-* **[Experiment 39](Thought_Experiments/8_Cosmic_Oddities_and_Deep_Time_Artifacts/39%20-%20Supernova%201987A,%20Dual-Signal%20Decoupling,%20and%20the%20Primordial%20Core%20Transit%20Wall.md):** The SN 1987A 13-second burst and multi-hour optical delay resolved as zero-mass neutrino chord transit through a primordial matter core wall.
-* **[Experiment 40](Thought_Experiments/8_Cosmic_Oddities_and_Deep_Time_Artifacts/40%20-%20Standard%20Candle%20Metric%20Failure%20and%20Line-of-Sight%20Void%20Dilation.md):** The Hubble tension resolved as a measurement artifact from filamentary non-expansion and line-of-sight void dilation.
+* **[Experiment 35](Thought_Experiments/7_Particle_Kinematics_and_Cosmological_Interactions/35%20-%20The%20Neutrino%20Detection%20Anomaly%20and
